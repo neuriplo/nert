@@ -242,7 +242,7 @@ alias of `nert`.
 
 ## Use from Neuriplo
 
-[Neuriplo](https://github.com/olibartfast/neuriplo) consumes NERT as its
+[Neuriplo](https://github.com/neuriplo/neuriplo) consumes NERT as its
 `NERT` inference backend, adapting it to Neuriplo's `InferenceInterface`. NERT
 itself has no knowledge of Neuriplo.
 
