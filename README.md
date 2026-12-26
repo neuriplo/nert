@@ -1,5 +1,11 @@
 # NERT (Neuriplo Engine Runtime)
 
+> **Always use a tagged release.** Do not depend on or build from branch tips
+> (`main`, `master`, `develop`, or feature branches); check out a release tag
+> from the [releases](https://github.com/neuriplo/nert/releases) page or pin
+> that tag in `FetchContent` or `versions.env`. Branch tips are development
+> snapshots and are not guaranteed to be compatible across repositories.
+
 NERT is a first-party ONNX inference runtime: an interpreter for ONNX
 opsets 11 and above. Each node resolves its effective schema, and the
 version-dependent operator forms are handled in place. Newer declarations are
